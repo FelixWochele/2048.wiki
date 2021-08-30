@@ -21,7 +21,7 @@ Die GUI Dateien sind unterteilt in
 + [...]View.fxml
 + I[...]View.fxml (Interface)
 
-so besteht eine Logik nahe dem UI, die aber nur die Ausgabe des Controler verarbeitet und für das korrekte Anzeigen sorgt. So ist eine klare Abtrennung zwischen Logik und UI gegeben.
+so besteht eine Logik nahe dem UI, die aber nur die Ausgabe des Controllers verarbeitet und für das korrekte Anzeigen sorgt. So ist eine klare Abtrennung zwischen Logik und UI gegeben.
 
 ### Random Spielmodus
 
