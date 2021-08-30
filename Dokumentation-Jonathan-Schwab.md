@@ -33,7 +33,7 @@ Globale Highscores zählen nur bei dem Standardspielmodus ("Random").
 
 Einfacher NodeJs Express WebServer (Backend):
 
-```
+```JavaScript
 var express = require('express');
 var app = express();
 var fs = require("fs");
