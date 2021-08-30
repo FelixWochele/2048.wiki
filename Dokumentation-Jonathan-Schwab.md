@@ -1,15 +1,12 @@
-Zuständigkeit
+# Zuständigkeit
 * Architektur
-* Factory-Pattern
+  * Factory-Pattern
+  * Schnittstellen
+* Businesslogik
+  * Highscore-Verwaltung
+  * Cooperative-Tile-Creator
 
-		○ Schnittstellen
-
-	• Businesslogik
-		○ Highscore-Verwaltung
-
-		○ Cooperative-Tile-Creator
-
-Module - Architektur
+# Module - Architektur
 
 Das Projekt 2048 besteht aus den drei Modulen
 
@@ -36,8 +33,7 @@ Globale Highscores zählen nur bei dem Standardspielmodus ("Random").
 
 Einfacher NodeJs Express WebServer (Backend):
 
-
-
+```
 var express = require('express');
 var app = express();
 var fs = require("fs");
@@ -109,7 +105,7 @@ var server = app.listen(3001, function () {
    var port = server.address().port
    console.log("Webserver läuft", host, port)
 })
-
+```
 
 
 
