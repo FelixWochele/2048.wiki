@@ -1,10 +1,10 @@
 Zuständigkeit
-	• Architektur
-		○ Factory-Pattern
-		○ Schnittstellen
-	• Businesslogik
-		○ Highscore-Verwaltung
-		○ Cooperative-Tile-Creator
+	* Architektur
+		*  Factory-Pattern
+		* Schnittstellen
+	*  Businesslogik
+		*   Highscore-Verwaltung
+		*  Cooperative-Tile-Creator
 
 Module - Architektur
 
@@ -29,7 +29,8 @@ Der Highscore eines Players wird local (Serialisierung in eine Datei) und Global
 Globale Highscores zählen nur bei dem Standardspielmodus ("Random").
 
 Einfacher NodeJs Express WebServer (Backend):
-`var express = require('express');
+`
+var express = require('express');
 var app = express();
 var fs = require("fs");
 var scores = [];
