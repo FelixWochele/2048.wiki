@@ -1,7 +1,6 @@
 Zuständigkeit
-
-	• Architektur
-		○ Factory-Pattern
+* Architektur
+* Factory-Pattern
 
 		○ Schnittstellen
 
