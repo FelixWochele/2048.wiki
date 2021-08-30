@@ -31,4 +31,6 @@ In diesem Spielmodus werden zu Beginn zwei Kacheln erzeugt und nach jedem darauf
 
 Der Game Controller wird von dem GUI nach einem entsprechenden Tastendruck aufgerufen. Dieser führt den Zug Logisch aus und ruft die Funktion (je nach Spielmodus) auf, welche eine neue Kachel erzeugt. Nach dem logische Ausführen des Zuges brechnet die GUI mit Hilfe des aktuellen Feldes die auszuführenden Animationen und führt diese aus. Durch das vorherige und aktuelle Spielfeld können alle Animationen berechnett werden ([GameView.java](https://github.com/FelixWochele/2048/blob/master/UI/src/View/Game/GameView.java))
 
+### GUI <-> GameController
 
+Das GUI und die Spiellogik sind in zwei unterschiedliche Projekte unterteilt, sodass eine klare Abgrenzung vorhanden ist. Das GUI kann so nur auf den Controller zugreifen und gibt Daten über eine Interface Schnittstelle weitetr. 
