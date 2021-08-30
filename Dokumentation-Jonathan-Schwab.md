@@ -1,10 +1,10 @@
-Zuständigkeit
-	* Architektur
-		*  Factory-Pattern
-		* Schnittstellen
-	*  Businesslogik
-		*   Highscore-Verwaltung
-		*  Cooperative-Tile-Creator
+# Zuständigkeit
+ 	* Architektur
+ 		*  Factory-Pattern
+ 		* Schnittstellen
+ 	*  Businesslogik
+ 		*   Highscore-Verwaltung
+ 		*  Cooperative-Tile-Creator
 
 Module - Architektur
 
