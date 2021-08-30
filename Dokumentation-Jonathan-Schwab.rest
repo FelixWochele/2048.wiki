@@ -1,8 +1,10 @@
 Zuständigkeit
+
 	• Architektur
 		○ Factory-Pattern
 
 		○ Schnittstellen
+
 	• Businesslogik
 		○ Highscore-Verwaltung
 
@@ -11,8 +13,11 @@ Zuständigkeit
 Module - Architektur
 
 Das Projekt 2048 besteht aus den drei Modulen
+
 	• Controller
+
 	• ControllerTest
+
 	• UI
 
 Es gibt eine unidirektionale Abhängigkeit vom UI-Modul zum Controller-Modul. Die Erzeugungsabhängigkeiten hiervon werden in der Klasse "ComponentFaktory" durch das Factory-Pattern mittels Schnittstellen entkoppelt. 
@@ -31,6 +36,8 @@ Der Highscore eines Players wird local (Serialisierung in eine Datei) und Global
 Globale Highscores zählen nur bei dem Standardspielmodus ("Random").
 
 Einfacher NodeJs Express WebServer (Backend):
+
+
 
 var express = require('express');
 var app = express();
