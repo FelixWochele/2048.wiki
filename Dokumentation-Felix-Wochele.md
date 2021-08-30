@@ -1,5 +1,6 @@
 ## Zuständigkeit
 
++ Github Repository
 + Gesamte GUI 
 + GameController (Logische Ausführung der Züge)
 + RandomTileCreator (Spielmodus Random)
