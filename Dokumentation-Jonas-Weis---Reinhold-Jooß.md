@@ -27,7 +27,7 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 
 Die Tests wurden bei einer Feldgröße von 4x4 und im Spielmodus "Random" durchgeführt. Aufgrund der Rechenzeit wird diese Konfiguration empfohlen.
 
-Da bei 500 bereits 100% der zehn Versuche gewonnen wurden, werden keine weiteren Daten erfasst. Theoretisch kann jedoch auch mit 1500 Wiederholungen gespielt werden. Ab einer Anzahl von ca. 1000 Wiederholungen merkt man jedoch eine klare Verzögerung durch die Rechenzeit. 
+Da bei 500 Wiederholungen 100% der Versuche gewonnen wurden, werden keine weiteren Daten erfasst. Theoretisch kann jedoch auch mit 1500 Wiederholungen gespielt werden. Ab einer Anzahl von ca. 1000 Wiederholungen merkt man jedoch eine klare Verzögerung durch die Rechenzeit. 
 
 # Umsetzung
 Bei der Initialisierung wird ein "GameOptions"-Objekt an den Konstruktor übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
