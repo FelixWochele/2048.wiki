@@ -1,4 +1,4 @@
-Wilkommen zu dem 2048 wiki!
+Wilkommen zu der 2048 Wiki!
 
 <img align="right" width="220" height="90" src="https://github.com/FelixWochele/2048/blob/master/DHBW_Logo.png">
 
