@@ -30,7 +30,7 @@ Die Testergebnisse sind von Feldgröße 4x4 und Spielmodus "Random". Aufgrund de
 Da bei 500 bereits 100% der zehn Versuche gewonnen wurden, werden keine weiteren Daten erfasst. Theoretisch kann jedoch auch mit 1500 Wiederholungen gespielt werden. Ab dem Bereich von ca. 1000 Wiederholungen merkt man jedoch eine klare Verzögerung durch die Rechenzeit. 
 
 # Umsetzung
-Die Initialisierung erfolgt durch den Konstruktor. Durch diesen wird ein "GameOptions"-Objekt übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
+Bei der Initialisierung wird ein "GameOptions"-Objekt an den Konstruktor übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
 
 
 Die Methode ```Directions calculateNextDirection(Tile[][] pField)``` wird extern für jeden Zug aufgerufen. 
