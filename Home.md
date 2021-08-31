@@ -2,7 +2,7 @@ Wilkommen zu dem 2048 wiki!
 
 + [Anleitung](https://github.com/FelixWochele/2048/blob/master/README.md)
 
-Hier finden Sie die Dokumentation zum Projekt.
+Hier finden Sie die Dokumentation der Projektgruppenmitglieder zum Projekt.
 
 + [Dokumentation Adrian Liehner](https://github.com/FelixWochele/2048/wiki/Dokumentation-Adrian-Liehner)
 
