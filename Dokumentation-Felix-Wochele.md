@@ -1,6 +1,6 @@
 ## Zuständigkeit
 
-+ Github Repository
++ GitHub Repository
 + Gesamte GUI 
 + GameController (Logische Ausführung der Züge)
 + RandomTileCreator (Spielmodus Random)
@@ -12,7 +12,7 @@ Diese Bereiche beinhalten folgende Dateien:
 + [2048\Controller\src\Game\GameController.java](https://github.com/FelixWochele/2048/blob/master/Controller/src/Game/GameController.java)
 + [2048\Controller\src\Game\TileCreator\RandomTileCreator.java](https://github.com/FelixWochele/2048/blob/master/Controller/src/Game/TileCreator/RandomTileCreator.java)
 
-## Architektur 
+## Architektur - Erläuterung 
 
 ### GUI
 
