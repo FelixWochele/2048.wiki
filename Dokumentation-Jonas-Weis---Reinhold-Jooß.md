@@ -23,7 +23,9 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 | ----------------| --------- | ------- | --------- | --------- | -------- | -------- |
 |         10      | 2048      | 1029    | 27336     | 13058     | 83       | 30%      |
 |        100      | 4096      | 2663    | 60680     | 39572     | 259      | 90%      |
-|        500      |           |         |           |           |          |          |
+|        500      |           |         |           |           |          | 100%     |
+
+Die Testergebnisse sind von Feldgröße 4x4 und Spielmodus "Random". Aufgrund der Rechenzeit wird diese Konfiguration empfohlen.
 
 Da bei 500 bereits 100% der zehn Versuche gewonnen wurden, werden keine weiteren Daten erfasst. Theoretisch kann jedoch auch mit 1500 Wiederholungen gespielt werden. Ab dem Bereich von ca. 1000 Wiederholungen merkt man jedoch eine klare Verzögerung durch die Rechenzeit. 
 
