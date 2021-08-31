@@ -61,7 +61,7 @@ return direction;
 ```
 
 Zum Schluss wird die Direction mit dem höchsten Score zurückgegeben und der Zug ausgeführt. 
-Unten sieht man die immer aufgerufene Methode ```int getScore(Tile[][] pField, Directions pDirection)```. 
+Hierunter findet man die iterativ aufgerufene Methode ```int getScore(Tile[][] pField, Directions pDirection)```:
 
 ```java
 Tile[][] newField;
