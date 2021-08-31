@@ -1,8 +1,10 @@
 # Zuständigkeit
-* AI-Player
-... und alle nötigen Anpassungen, z.B. im Game-Controller. 
-Dazu gehören folgende Bereiche: 
-+ [2048\Controller\src\AI\\.](https://github.com/FelixWochele/2048/tree/master/Controller/src/AI)
+AI-Player und alle nötigen Anpassungen
+
+Hauptbereich:
+[2048\Controller\src\AI\\.](https://github.com/FelixWochele/2048/tree/master/Controller/src/AI)
+
+Weitere Anpassungen fanden im GameController, MenueView, ModusMenueView und GameView statt. 
 
 # Theorie
 Zur Lösung soll ein Monte-Carlo-Algorithmus verwendet werden. 
@@ -79,3 +81,18 @@ switch (randomNum)
 }
 return direction;
 ```
+
+Erstere (```isGameOver(Tile[][] virtualField)```) sieht folgendermaßen aus:
+```java
+for(int i = 0; i < virtualField[0].length; i++)
+{
+     for(int j = 0; j < virtualField[0].length; j++)
+{
+     if(virtualField[i][j] == null) return false;
+}
+}
+if(checkForNeighbours(virtualField)) return false;
+return true;
+```
+
+Damit sollten die relevantesten Sachen abgehandelt sein.
