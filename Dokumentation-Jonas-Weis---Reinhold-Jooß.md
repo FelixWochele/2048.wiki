@@ -23,40 +23,40 @@ In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend 
 
 ```java
 Map<Directions,Integer> appearances = new HashMap<>();
-        appearances.put(Directions.UP,0);
-        appearances.put(Directions.DOWN,0);
-        appearances.put(Directions.LEFT,0);
-        appearances.put(Directions.RIGHT,0);
-        int up, down, left, right;
+appearances.put(Directions.UP,0);
+appearances.put(Directions.DOWN,0);
+appearances.put(Directions.LEFT,0);
+appearances.put(Directions.RIGHT,0);
+int up, down, left, right;
 
-        for(int i = 0; i < aRounds; i++)
-        {
-            up = getScore(pField, Directions.UP);
-            down = getScore(pField, Directions.DOWN);
-            left = getScore(pField, Directions.LEFT);
-            right = getScore(pField, Directions.RIGHT);
+for(int i = 0; i < aRounds; i++)
+{
+      up = getScore(pField, Directions.UP);
+      down = getScore(pField, Directions.DOWN);
+      left = getScore(pField, Directions.LEFT);
+      right = getScore(pField, Directions.RIGHT);
 
-            appearances.put(Directions.UP, appearances.get(Directions.UP)+up);
-            appearances.put(Directions.DOWN, appearances.get(Directions.DOWN)+down);
-            appearances.put(Directions.LEFT, appearances.get(Directions.LEFT)+left);
-            appearances.put(Directions.RIGHT, appearances.get(Directions.RIGHT)+right);
-        }
-        var direction =  Collections.max(appearances.entrySet(), Map.Entry.comparingByValue()).getKey();
-        return direction;
+      appearances.put(Directions.UP, appearances.get(Directions.UP)+up);
+      appearances.put(Directions.DOWN, appearances.get(Directions.DOWN)+down);
+      appearances.put(Directions.LEFT, appearances.get(Directions.LEFT)+left);
+      appearances.put(Directions.RIGHT, appearances.get(Directions.RIGHT)+right);
+}
+var direction =  Collections.max(appearances.entrySet(), Map.Entry.comparingByValue()).getKey();
+return direction;
 ```
 
 Zum Schluss wird die größte Direction zurückgegeben und der Zug ausgeführt. 
 Unten sieht man die immer aufgerufene Methode ```public int getScore(Tile[][] pField, Directions pDirection)```. 
 
 ```java
-        Tile[][] newField;
-        aTileCreator.generateField(pField.length);
-        newField = aGameController.calculateNewField(pDirection, Utilities.copyField(pField));
-        newField = aTileCreator.generateNewNumber(newField, 2, 4);
-        while(!aGameController.isGameOver(newField))
-        {
-            newField = aGameController.calculateNewField(makeRandomMove(), newField);
-            newField = aTileCreator.generateNewNumber(newField, 2, 4);
-        }
-        return aGameController.getScore();
+Tile[][] newField;
+aTileCreator.generateField(pField.length);
+newField = aGameController.calculateNewField(pDirection, Utilities.copyField(pField));
+newField = aTileCreator.generateNewNumber(newField, 2, 4);
+while(!aGameController.isGameOver(newField))
+{
+      newField = aGameController.calculateNewField(makeRandomMove(), newField);
+      newField = aTileCreator.generateNewNumber(newField, 2, 4);
+}
+return aGameController.getScore();
 ```
