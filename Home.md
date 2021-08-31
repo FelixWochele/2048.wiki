@@ -8,4 +8,4 @@ Hier finden Sie die Dokumentation zum Projekt.
 
 + [Dokumentation Felix Wochele](https://github.com/FelixWochele/2048/wiki/Dokumentation-Felix-Wochele)
 
-+ [Dokumentation Felix Wochele](https://github.com/FelixWochele/2048/wiki/Dokumentation-Reinhold-Joo%C3%9F---Jonas-Weis)
++ [Dokumentation Jonas Weis + Reinhold Jooß](https://github.com/FelixWochele/2048/wiki/Dokumentation-Jonas-Weis---Reinhold-Joo%C3%9F)
