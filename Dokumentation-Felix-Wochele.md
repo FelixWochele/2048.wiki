@@ -27,7 +27,7 @@ Die Navigation in den Menüs ist ausschließlich in dem GUI Projekt und den einz
 
 ### Random Spielmodus
 
-In diesem Spielmodus werden zu Beginn zwei Kacheln erzeugt und nach jedem darauffolgenden Zug eine weitere. Es besteht die Möglichkeit einer Kachel mit dem Wert 2 oder 4, mit der jeweiligen Chance von 90% und 10%. Die Kacheln werden nur auf freien Feldern platziert. 
+In diesem Spielmodus werden zu Beginn zwei Kacheln erzeugt und nach jedem darauffolgenden Zug eine weitere. Es besteht die Möglichkeit, dass eine Kachel mit dem Wert 2 oder 4 erzeugt wird, mit der jeweiligen Chance von 90% und 10%. Die Kacheln werden nur auf freien Feldern platziert. 
 
 ### GameController 
 
