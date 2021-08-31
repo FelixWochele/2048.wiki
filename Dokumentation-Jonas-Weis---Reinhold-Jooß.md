@@ -78,7 +78,7 @@ return aGameController.getScore();
 
 Für jede Simulation muss das Feld erst kopiert werden, dann wird die Methode ```Tile[][] calculateNewField(Direction direction, Tile[][] virtualField)``` aus dem GameController aufgerufen und der Move ausgeführt. Danach werden zufällig generierte Züge gemacht, bis das Game Over erreicht ist. Die Züge werden mit der Methode ```Directions makeRandomMove()``` generiert und anschließend das Game Over mit ```boolean isGameOver(Tile[][] virtualField)``` vom GameController überprüft.
 
-```Directions makeRandomMove()```
+```Directions makeRandomMove()```:
 ```java
 Directions direction;
 int randomNum = ThreadLocalRandom.current().nextInt(1, 4 + 1);
@@ -93,7 +93,7 @@ switch (randomNum)
 return direction;
 ```
 
-```boolean isGameOver(Tile[][] virtualField)```
+```boolean isGameOver(Tile[][] virtualField)```:
 ```java
 for(int i = 0; i < virtualField[0].length; i++)
 {
