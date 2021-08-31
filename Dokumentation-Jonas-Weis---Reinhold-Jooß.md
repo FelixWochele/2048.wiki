@@ -17,6 +17,8 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Durc
 ...
 
 # Umsetzung
+Die Intialisierung erfolgt durch den Konstruktor. Durch diesen wird ein "GameOptions"-Objekt übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
+
 
 Die Methode ```public Directions calculateNextDirection(Tile[][] pField)``` wird von extern für jeden Zug aufgerufen. 
 In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend wird die for-schleife so oft durchlaufen, wie der Nutzer die Zahl der Wiederholungen pro Zug angegeben hat. Standardmäßig sind 250 eingestellt. 
@@ -45,7 +47,7 @@ var direction =  Collections.max(appearances.entrySet(), Map.Entry.comparingByVa
 return direction;
 ```
 
-Zum Schluss wird die größte Direction zurückgegeben und der Zug ausgeführt. 
+Zum Schluss wird die Direction mit dem höchsten Score zurückgegeben und der Zug ausgeführt. 
 Unten sieht man die immer aufgerufene Methode ```public int getScore(Tile[][] pField, Directions pDirection)```. 
 
 ```java
@@ -59,4 +61,19 @@ while(!aGameController.isGameOver(newField))
       newField = aTileCreator.generateNewNumber(newField, 2, 4);
 }
 return aGameController.getScore();
+```
+
+Für jede Simulation muss das Feld erst kopiert werden, dann wird die Methode ```calculateNewField(Direction direction, Tile[][] virtualField)``` aus dem Game-Controller aufgerufen und der Move gespielt. Danach werden randomisiert die Züge gemacht, bis zum Game Over. Dies wird durch die eigens implementierte Methoden ```isGameOver(Tile[][] virtualField)``` ```Directions makeRandomMove()```und überprüft. In letzterem wird einfach eine zufällige Direction ausgewählt.
+```java
+Directions direction;
+int randomNum = ThreadLocalRandom.current().nextInt(1, 4 + 1);
+switch (randomNum)
+{
+     case 1: direction = Directions.UP; break;
+     case 2: direction = Directions.DOWN; break;
+     case 3: direction = Directions.LEFT; break;
+     case 4: direction = Directions.RIGHT; break;
+     default: direction = Directions.UP; break;
+}
+return direction;
 ```
