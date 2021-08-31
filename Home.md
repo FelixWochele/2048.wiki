@@ -1,5 +1,7 @@
 Wilkommen zu dem 2048 wiki!
 
++ [Anleitung](https://github.com/FelixWochele/2048/blob/master/README.md)
+
 Hier finden Sie die Dokumentation zum Projekt.
 
 + [Dokumentation Adrian Liehner](https://github.com/FelixWochele/2048/wiki/Dokumentation-Adrian-Liehner)
@@ -10,4 +12,3 @@ Hier finden Sie die Dokumentation zum Projekt.
 
 + [Dokumentation Jonas Weis + Reinhold Jooß](https://github.com/FelixWochele/2048/wiki/Dokumentation-Jonas-Weis---Reinhold-Joo%C3%9F)
 
-+ [Anleitung](https://github.com/FelixWochele/2048/blob/master/README.md)
