@@ -23,7 +23,7 @@ Die GUI Dateien sind unterteilt in
 + I[...]View.fxml (Interface)
 
 so besteht eine Logik nahe dem GUI, die aber nur die Ausgabe des Controllers verarbeitet und für das korrekte Anzeigen sorgt. So ist eine klare Abtrennung zwischen tatsächlicher Logik und GUI gegeben. 
-Die Navigation in den Menüs ist ausschließlich in dem GUI Projekt und den einzelnen Unterordnern realisiert und der Controller so nur für die reine Spiellogik zuständig. Jeder Unterordner im Projekt GUI bildet eine Ebene des Menüs ab. Zum Beispiel ist in [2048/UI/src/View/Game/GameView.java](https://github.com/FelixWochele/2048/blob/master/UI/src/View/Game/GameView.java) die Spielfeldoberfläche und in [2048/UI/src/View/Highscore/HighscoreView.java](https://github.com/FelixWochele/2048/blob/master/UI/src/View/Highscore/HighscoreView.java) ist die Oberfläche zum Abrufen der Highscores definiert. 
+Die Navigation in den Menüs ist ausschließlich in dem GUI Projekt und den einzelnen Unterordnern realisiert und der Controller so nur für die reine Spiellogik zuständig. Jeder Unterordner im Projekt GUI bildet eine Ebene des Menüs ab. Zum Beispiel ist in [2048/UI/src/View/Game/.](https://github.com/FelixWochele/2048/blob/master/UI/src/View/Game/) die Spielfeldoberfläche und in [2048/UI/src/View/Highscore/.](https://github.com/FelixWochele/2048/blob/master/UI/src/View/Highscore/) die Oberfläche zum Abrufen der Highscores definiert. 
 
 ### Random Spielmodus
 
