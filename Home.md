@@ -1,5 +1,7 @@
 Wilkommen zu dem 2048 wiki!
 
+<img align="right" width="220" height="90" src="https://github.com/FelixWochele/2048/blob/master/DHBW_Logo.png">
+
 + [Anleitung](https://github.com/FelixWochele/2048/blob/master/README.md)
 
 Hier finden Sie die Dokumentation der Projektgruppenmitglieder zum Projekt.
