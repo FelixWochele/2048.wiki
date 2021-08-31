@@ -17,8 +17,14 @@ Der Algorithmus geht folgendermaßen vor:
 --> All dies erneut durchlaufen (z.B. 500 mal) und die Scores summieren
 --> Nach den Durchläufen jenen Zug nehmen, welcher den höchsten Score hat
 
-Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Durchgänge):
-...
+Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Versuche je Reihe, gerundet):
+
+| Wiederholungen  | Max Tile | AvG Tile | Max Score | AvG Score | AvG Time | Gewonnen |
+| ----------------| --------- | ------- | --------- | --------- | -------- | -------- |
+|         10      | 2048      | 1029    | 27336     | 13058     | 83       | 30%      |
+|        100      |           |         |           |           |          |          |
+|        500      |           |         |           |           |          |          |
+|       1500      |           |         |           |           |          |          |
 
 # Umsetzung
 Die Intialisierung erfolgt durch den Konstruktor. Durch diesen wird ein "GameOptions"-Objekt übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
