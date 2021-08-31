@@ -27,12 +27,12 @@ Die Navigation in den Menüs ist ausschließlich in dem GUI Projekt und den einz
 
 ### Random Spielmodus
 
-In diesem Spielmodus werden zu Beginn zwei Kacheln erzeugt und nach jedem darauffolgenden Zug eine weitere. Es besteht die möglichkeit einer Kachel mit dem Wert 2 oder 4, mit der jeweiligen Chance von 90% und 10%. Die Kacheln werden nur auf freien Feldern platziert. 
+In diesem Spielmodus werden zu Beginn zwei Kacheln erzeugt und nach jedem darauffolgenden Zug eine weitere. Es besteht die Möglichkeit einer Kachel mit dem Wert 2 oder 4, mit der jeweiligen Chance von 90% und 10%. Die Kacheln werden nur auf freien Feldern platziert. 
 
-### GameControler 
+### GameController 
 
-Der Game Controller wird von dem GUI nach einem entsprechenden Tastendruck aufgerufen. Dieser führt den Zug Logisch aus und ruft die Funktion (je nach Spielmodus) auf, welche eine neue Kachel erzeugt. Nach dem logische Ausführen des Zuges brechnet die GUI mit Hilfe des aktuellen Feldes die auszuführenden Animationen und führt diese aus. Durch das vorherige und aktuelle Spielfeld können alle Animationen berechnett werden ([GameView.java](https://github.com/FelixWochele/2048/blob/master/UI/src/View/Game/GameView.java))
+Der Game Controller wird von dem GUI nach einem entsprechenden Tastendruck in eine Richtung aufgerufen. Dieser führt den Zug Logisch aus und ruft danach die Funktion auf (je nach Spielmodus), welche eine neue Kachel erzeugt ([TileCreator](https://github.com/FelixWochele/2048/tree/master/Controller/src/Game/TileCreator)). Nach dem logische Ausführen des Zuges berechnet das GUI mit Hilfe des aktuellen Feldes die auszuführenden Animationen und führt diese aus. Durch das in der GUI gegebene vorherige und das vom Game Controller aktuelle Spielfeld, können alle Animationen berechnet werden ([GameView.java](https://github.com/FelixWochele/2048/blob/master/UI/src/View/Game/GameView.java))
 
 ### GUI <-> GameController
 
-Das GUI und die Spiellogik sind in zwei unterschiedliche Projekte unterteilt, sodass eine klare Abgrenzung vorhanden ist. Das GUI kann so nur auf den Controller zugreifen und gibt Daten über eine Interface Schnittstelle weiter. 
+Das GUI und die Spiellogik sind in zwei unterschiedliche Projekte unterteilt, sodass eine klare Abgrenzung vorhanden ist. Das GUI kann nur auf den Controller zugreifen, da eine gegenseitige Abhängigkeit nicht möglich ist. Das GUI bekommt die berechneten Spielfelddaten über eine Interface Schnittstelle weiter. 
