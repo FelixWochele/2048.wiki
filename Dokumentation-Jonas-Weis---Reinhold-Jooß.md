@@ -1,6 +1,8 @@
 # Zuständigkeit
 * AI-Player
 ... und alle nötigen Anpassungen, z.B. im Game-Controller. 
+Dazu gehören folgende Bereiche: 
++ [2048\Controller\src\AI\\.](https://github.com/FelixWochele/2048/tree/master/Controller/src/AI)
 
 # Theorie
 Zur Lösung soll ein Monte-Carlo-Algorithmus verwendet werden. 
