@@ -7,3 +7,5 @@ Hier finden Sie die Dokumentation zum Projekt.
 + [Dokumentation Jonathan Schwab ](https://github.com/FelixWochele/2048/wiki/Dokumentation-Jonathan-Schwab)
 
 + [Dokumentation Felix Wochele](https://github.com/FelixWochele/2048/wiki/Dokumentation-Felix-Wochele)
+
++ [Dokumentation Felix Wochele](https://github.com/FelixWochele/2048/wiki/Dokumentation-Reinhold-Joo%C3%9F---Jonas-Weis)
