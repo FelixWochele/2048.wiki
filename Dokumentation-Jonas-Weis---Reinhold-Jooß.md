@@ -30,11 +30,11 @@ Die Testergebnisse sind von Feldgröße 4x4 und Spielmodus "Random". Aufgrund de
 Da bei 500 bereits 100% der zehn Versuche gewonnen wurden, werden keine weiteren Daten erfasst. Theoretisch kann jedoch auch mit 1500 Wiederholungen gespielt werden. Ab dem Bereich von ca. 1000 Wiederholungen merkt man jedoch eine klare Verzögerung durch die Rechenzeit. 
 
 # Umsetzung
-Die Intialisierung erfolgt durch den Konstruktor. Durch diesen wird ein "GameOptions"-Objekt übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
+Die Initialisierung erfolgt durch den Konstruktor. Durch diesen wird ein "GameOptions"-Objekt übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
 
 
-Die Methode ```public Directions calculateNextDirection(Tile[][] pField)``` wird extern für jeden Zug aufgerufen. 
-In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend wird die for-schleife so oft durchlaufen, wie der Nutzer die Zahl der Wiederholungen pro Zug angegeben hat. Standardmäßig sind 250 eingestellt. 
+Die Methode ```Directions calculateNextDirection(Tile[][] pField)``` wird extern für jeden Zug aufgerufen. 
+In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend wird die For-Schleife so oft durchlaufen, wie es vom Nutzer im Menü eingestellt wurde. Standardmäßig sind 250 eingestellt. 
 
 ```java
 Map<Directions,Integer> appearances = new HashMap<>();
@@ -61,7 +61,7 @@ return direction;
 ```
 
 Zum Schluss wird die Direction mit dem höchsten Score zurückgegeben und der Zug ausgeführt. 
-Unten sieht man die immer aufgerufene Methode ```public int getScore(Tile[][] pField, Directions pDirection)```. 
+Unten sieht man die immer aufgerufene Methode ```int getScore(Tile[][] pField, Directions pDirection)```. 
 
 ```java
 Tile[][] newField;
@@ -76,7 +76,7 @@ while(!aGameController.isGameOver(newField))
 return aGameController.getScore();
 ```
 
-Für jede Simulation muss das Feld erst kopiert werden, dann wird die Methode ```calculateNewField(Direction direction, Tile[][] virtualField)``` aus dem GameController aufgerufen und der Move ausgeführt. Danach werden zufällig generierte Züge gemacht, bis das Game Over erreicht ist. Die Züge werden mit der Methode ```Directions makeRandomMove()``` generiert und anschließend das Game Over mit ```isGameOver(Tile[][] virtualField)``` vom GameController überprüft.
+Für jede Simulation muss das Feld erst kopiert werden, dann wird die Methode ```Tile[][] calculateNewField(Direction direction, Tile[][] virtualField)``` aus dem GameController aufgerufen und der Move ausgeführt. Danach werden zufällig generierte Züge gemacht, bis das Game Over erreicht ist. Die Züge werden mit der Methode ```Directions makeRandomMove()``` generiert und anschließend das Game Over mit ```boolean isGameOver(Tile[][] virtualField)``` vom GameController überprüft.
 
 ```Directions makeRandomMove()```:
 ```java
@@ -93,7 +93,7 @@ switch (randomNum)
 return direction;
 ```
 
-```isGameOver(Tile[][] virtualField)```:
+```boolean isGameOver(Tile[][] virtualField)```:
 ```java
 for(int i = 0; i < virtualField[0].length; i++)
 {
