@@ -22,7 +22,7 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 | Wiederholungen  | Max Tile | AvG Tile | Max Score | AvG Score | AvG Time | Gewonnen |
 | ----------------| --------- | ------- | --------- | --------- | -------- | -------- |
 |         10      | 2048      | 1029    | 27336     | 13058     | 83       | 30%      |
-|        100      |           |         |           |           |          |          |
+|        100      | 4096      | 2663    | 60680     | 39572     | 259      | 90%      |
 |        500      |           |         |           |           |          |          |
 |       1500      |           |         |           |           |          |          |
 
