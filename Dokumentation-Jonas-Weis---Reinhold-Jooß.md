@@ -22,8 +22,8 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 | Wiederholungen  | Max Tile | AvG Tile | Max Score | AvG Score | AvG Time | Gewonnen |
 | ----------------| --------- | ------- | --------- | --------- | -------- | -------- |
 |         10      | 2048      | 1029    | 27336     | 13058     | 83s      | 30%      |
-|        100      | 4096      | 2663    | 60680     | 39572     | 259s     | 90%      |
-|        500      |           |         |           |           |          | 100%     |
+|        100      | 4096      | 2764    | 60680     | 41175     | 270s     | 90%      |
+|        500      | 4096      | 3277    | 79904     | 58010     | 711s     | 100%     |
 
 Die Testergebnisse sind von Feldgröße 4x4 und Spielmodus "Random". Aufgrund der Rechenzeit wird diese Konfiguration empfohlen.
 
@@ -37,11 +37,11 @@ Die Methode ```Directions calculateNextDirection(Tile[][] pField)``` wird extern
 In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend wird die For-Schleife so oft durchlaufen, wie es vom Nutzer im Menü eingestellt wurde. Standardmäßig sind 250 eingestellt. 
 
 ```java
-Map<Directions,Integer> appearances = new HashMap<>();
-appearances.put(Directions.UP,0);
-appearances.put(Directions.DOWN,0);
-appearances.put(Directions.LEFT,0);
-appearances.put(Directions.RIGHT,0);
+Map<Directions,Long> appearances = new HashMap<>();
+appearances.put(Directions.UP,0L);
+appearances.put(Directions.DOWN,0L);
+appearances.put(Directions.LEFT,0L);
+appearances.put(Directions.RIGHT,0L);
 int up, down, left, right;
 
 for(int i = 0; i < aRounds; i++)
@@ -51,10 +51,10 @@ for(int i = 0; i < aRounds; i++)
       left = getScore(pField, Directions.LEFT);
       right = getScore(pField, Directions.RIGHT);
 
-      appearances.put(Directions.UP, appearances.get(Directions.UP)+up);
-      appearances.put(Directions.DOWN, appearances.get(Directions.DOWN)+down);
-      appearances.put(Directions.LEFT, appearances.get(Directions.LEFT)+left);
-      appearances.put(Directions.RIGHT, appearances.get(Directions.RIGHT)+right);
+      appearances.put(Directions.UP, appearances.get(Directions.UP)+Long.valueOf(up));
+      appearances.put(Directions.DOWN, appearances.get(Directions.DOWN)+Long.valueOf(down));
+      appearances.put(Directions.LEFT, appearances.get(Directions.LEFT)+Long.valueOf(left));
+      appearances.put(Directions.RIGHT, appearances.get(Directions.RIGHT)+Long.valueOf(right));
 }
 var direction =  Collections.max(appearances.entrySet(), Map.Entry.comparingByValue()).getKey();
 return direction;
