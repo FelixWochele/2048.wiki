@@ -4,18 +4,18 @@ AI-Player und alle nötigen Anpassungen
 Hauptbereich:
 [2048\Controller\src\AI\\.](https://github.com/FelixWochele/2048/tree/master/Controller/src/AI)
 
-Weitere Anpassungen fanden im GameController, MenueView, ModusMenueView und GameView statt. 
+Weitere Anpassungen fanden im GameController, MenueView, ModusMenueView und GameView statt. Diese waren notwendig, um Züge zu simulieren, welche das aktuelle Spielfeld nicht beeinträchtigen. 
 
 # Theorie
-Zur Lösung soll ein Monte-Carlo-Algorithmus verwendet werden. 
-Es handelt sich um einen nicht-deterministischen Algorithmus, für den vor allem das "Gesetz der großen Zahlen" eine Grundlage bildet. 
+Zur Lösung des Spiels soll ein Monte-Carlo-Algorithmus verwendet werden. 
+Es handelt sich dabei um einen nicht-deterministischen Algorithmus, für den vor allem das "Gesetz der großen Zahlen" eine Grundlage bildet. 
 Konkret wird bei jedem Zug unterschieden zwischen vier möglichen Richtungen: "UP", "DOWN", "LEFT", "RIGHT". 
 Der Algorithmus geht folgendermaßen vor:
-1. Kopieren des Spielfeldes und simulieren des jeweiligen der vier Züge als nächsten Zug (für alle vier)
-2. Randomisiert Züge spielen bis zum Game Over
-3. Score beim Game Over zurück geben und diesen Wert speichern
---> All dies erneut durchlaufen (z.B. 500 mal) und die Scores summieren
---> Nach den Durchläufen jenen Zug nehmen, welcher den höchsten Score hat
+1. Kopieren des Spielfeldes und Simulieren des jeweiligen Zuges als nächsten Zug (für alle vier)
+2. Zufällig generierte Züge spielen bis "Game Over" erreicht ist
+3. Den bei der Simulation erreichten Score zurückgeben und diesen Wert speichern
+--> Schritt 1-3 erneut durchlaufen (z.B. 500 mal) und die Scores summieren
+--> Nach den Durchläufen wird der entsprechende Zug mit dem höchsten Score ausgeführt und der Algorithmus wird auf dem neuen Spielfeld erneut aufgerufen
 
 Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Versuche je Reihe, gerundet):
 
@@ -30,7 +30,7 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 Die Intialisierung erfolgt durch den Konstruktor. Durch diesen wird ein "GameOptions"-Objekt übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
 
 
-Die Methode ```public Directions calculateNextDirection(Tile[][] pField)``` wird von extern für jeden Zug aufgerufen. 
+Die Methode ```public Directions calculateNextDirection(Tile[][] pField)``` wird extern für jeden Zug aufgerufen. 
 In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend wird die for-schleife so oft durchlaufen, wie der Nutzer die Zahl der Wiederholungen pro Zug angegeben hat. Standardmäßig sind 250 eingestellt. 
 
 ```java
