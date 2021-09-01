@@ -21,15 +21,15 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 
 | Wiederholungen  | max Tile | avg Tile | max Score | avg Score | avg Time | Gewonnen | Score/Sek |
 | ----------------| --------- | ------- | --------- | --------- | -------- | -------- | --------- |
-|         10      | 2048      | 1029    | 27336     | 13058     | 83s      | 30%      | 134       |
-|        100      | 4096      | 2764    | 60680     | 41175     | 270s     | 90%      | 148       |
-|        250      | 4096      | 2901    | 78800     | 50208     | 439s     | 90%      | 109       |
-|        500      | 4096      | 3277    | 79904     | 58010     | 711s     | 100%     | 79        |
-|       1500      |           |         |           |           |          |          |           |
+|         10      | 2048      | 1029    | 27336     | 13058     | **83s**  | 30%      | 134       |
+|        100      | **4096**  | 2764    | 60680     | 41175     | 270s     | 90%      | **148**   |
+|        250      | **4096**  | 2901    | 78800     | 50208     | 439s     | 90%      | 109       |
+|        500      | **4096**  | **3481**| **79904** | **57502** | 704s     | **100%** | 80        |
+|       1500      | **4096**  | 2867    | 79828     | 51398     | 1491s    | **100%** | 33        |
 
 Die Tests wurden bei einer Feldgröße von 4x4 und im Spielmodus "Random" durchgeführt (Achtung: Aufgrund der Rechenzeit von MinMax wird diese Konfiguration empfohlen). 
 Pro Versuchsreihe werden 10 Spiele gespielt. Es ist zu erkennen, dass 100 und 250 Wiederholungen schon sehr gute Scores erreichen, jedoch ein von zehn mal vor der 2048 scheiterten. Bei 500 Wiederholungen wurde die 2048 jedes mal erreicht. Standardmäßig sind 250 Wiederholungen eingestellt. 
-Die Versuchsreihe für 1500 Wiederholungen befindet sich in der Umsetzung. 
+Die Versuchsreihe für 1500 Wiederholungen überrascht mit einer schlechteren Performance als die mit 500 Wiederholungen. Aufgrund der Ausführungsdauer wird jedoch generell 500 Wiederholungen empfohlen. 
 
 # Umsetzung
 Bei der Initialisierung wird ein "GameOptions"-Objekt an den Konstruktor übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
