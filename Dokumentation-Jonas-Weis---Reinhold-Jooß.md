@@ -25,7 +25,7 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 |        100      | 4096      | 2764    | 60680     | 41175     | 270s     | 90%      | 148       |
 |        250      | 4096      | 2901    | 78800     | 50208     | 439s     | 90%      | 109       |
 |        500      | 4096      | 3277    | 79904     | 58010     | 711s     | 100%     | 79        |
-|       1500      | xxxx      | xxxx    | xxxxx     | xxxxx     | xxxs     | 100%     | xx        |
+|       1500      |           |         |           |           |          |          |           |
 
 Die Tests wurden bei einer Feldgröße von 4x4 und im Spielmodus "Random" durchgeführt (Achtung: Aufgrund der Rechenzeit von MinMax wird diese Konfiguration empfohlen). 
 Pro Versuchsreihe werden 10 Spiele gespielt. Es ist zu erkennen, dass 100 und 250 Wiederholungen schon sehr gute Scores erreichen, jedoch ein von 10 mal vor der 2048 scheiterten. Bei 500 Wiederholungen wurde die 2048 jedes mal erreicht. Standardmäßig sind 250 Wiederholungen eingestellt. 
