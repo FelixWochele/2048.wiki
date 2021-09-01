@@ -24,7 +24,8 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 |         10      | 2048      | 1029    | 27336     | 13058     | **83s**  | 30%      | 134       |
 |        100      | **4096**  | 2764    | 60680     | 41175     | 270s     | 90%      | **148**   |
 |        250      | **4096**  | 2901    | 78800     | 50208     | 439s     | 90%      | 109       |
-|        500      | **4096**  | **3481**| **79904** | **57502** | 704s     | **100%** | 80        |
+|        500      | **4096**  | 3481    | **79904** | 57502     | 704s     | **100%** | 80        |
+|       1000      | **4096**  | **3686**| 79104     | **62804** | 1501s    | **100%** | 41        |
 |       1500      | **4096**  | 2867    | 79828     | 51398     | 1491s    | **100%** | 33        |
 
 Die Tests wurden bei einer Feldgröße von 4x4 und im Spielmodus "Random" durchgeführt (Achtung: Aufgrund der Rechenzeit von MinMax wird diese Konfiguration empfohlen). 
