@@ -28,7 +28,7 @@ Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Vers
 |       1500      |           |         |           |           |          |          |           |
 
 Die Tests wurden bei einer Feldgröße von 4x4 und im Spielmodus "Random" durchgeführt (Achtung: Aufgrund der Rechenzeit von MinMax wird diese Konfiguration empfohlen). 
-Pro Versuchsreihe werden 10 Spiele gespielt. Es ist zu erkennen, dass 100 und 250 Wiederholungen schon sehr gute Scores erreichen, jedoch ein von 10 mal vor der 2048 scheiterten. Bei 500 Wiederholungen wurde die 2048 jedes mal erreicht. Standardmäßig sind 250 Wiederholungen eingestellt. 
+Pro Versuchsreihe werden 10 Spiele gespielt. Es ist zu erkennen, dass 100 und 250 Wiederholungen schon sehr gute Scores erreichen, jedoch ein von zehn mal vor der 2048 scheiterten. Bei 500 Wiederholungen wurde die 2048 jedes mal erreicht. Standardmäßig sind 250 Wiederholungen eingestellt. 
 Die Versuchsreihe für 1500 Wiederholungen befindet sich in der Umsetzung. 
 
 # Umsetzung
