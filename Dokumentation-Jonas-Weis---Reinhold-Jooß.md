@@ -19,22 +19,24 @@ Der Algorithmus geht folgendermaßen vor:
 
 Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Versuche je Reihe, gerundet):
 
-| Wiederholungen  | max Tile | avg Tile | max Score | avg Score | avg Time | Gewonnen |
-| ----------------| --------- | ------- | --------- | --------- | -------- | -------- |
-|         10      | 2048      | 1029    | 27336     | 13058     | 83s      | 30%      |
-|        100      | 4096      | 2764    | 60680     | 41175     | 270s     | 90%      |
-|        500      | 4096      | 3277    | 79904     | 58010     | 711s     | 100%     |
+| Wiederholungen  | max Tile | avg Tile | max Score | avg Score | avg Time | Gewonnen | Score/Sek |
+| ----------------| --------- | ------- | --------- | --------- | -------- | -------- | --------- |
+|         10      | 2048      | 1029    | 27336     | 13058     | 83s      | 30%      | 134       |
+|        100      | 4096      | 2764    | 60680     | 41175     | 270s     | 90%      | 148       |
+|        250      | 4096      | 2901    | 78800     | 50208     | 439s     | 90%      | 109       |
+|        500      | 4096      | 3277    | 79904     | 58010     | 711s     | 100%     | 79        |
+|       1500      | xxxx      | xxxx    | xxxxx     | xxxxx     | xxxs     | 100%     | xx        |
 
-Die Tests wurden bei einer Feldgröße von 4x4 und im Spielmodus "Random" durchgeführt. Aufgrund der Rechenzeit wird diese Konfiguration empfohlen.
-
-Da bei 500 Wiederholungen 100% der Versuche gewonnen wurden, werden keine weiteren Daten erfasst. Theoretisch kann jedoch auch mit 1500 Wiederholungen gespielt werden. Ab einer Anzahl von ca. 1000 Wiederholungen merkt man jedoch eine klare Verzögerung durch die Rechenzeit. 
+Die Tests wurden bei einer Feldgröße von 4x4 und im Spielmodus "Random" durchgeführt (Achtung: Aufgrund der Rechenzeit von MinMax wird diese Konfiguration empfohlen). 
+Pro Versuchsreihe werden 10 Spiele gespielt. Es ist zu erkennen, dass 100 und 250 Wiederholungen schon sehr gute Scores erreichen, jedoch ein von 10 mal vor der 2048 scheiterten. Bei 500 Wiederholungen wurde die 2048 jedes mal erreicht. Standardmäßig sind 250 Wiederholungen eingestellt. 
+Die Versuchsreihe für 1500 Wiederholungen befindet sich in der Umsetzung. 
 
 # Umsetzung
 Bei der Initialisierung wird ein "GameOptions"-Objekt an den Konstruktor übergeben, in welchem zum Beispiel die Anzahl der Wiederholungen der Simulation pro Zug oder der Modus gespeichert ist. 
 
 
 Die Methode ```Directions calculateNextDirection(Tile[][] pField)``` wird extern für jeden Zug aufgerufen. 
-In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend wird die For-Schleife so oft durchlaufen, wie es vom Nutzer im Menü eingestellt wurde. Standardmäßig sind 250 eingestellt. 
+In ihr folgt die Zuordnung der Scores zu den Zügen durch eine HashMap. Folgend wird die For-Schleife so oft durchlaufen, wie es vom Nutzer im Menü durch einen Slider eingestellt wurde.
 
 ```java
 Map<Directions,Long> appearances = new HashMap<>();
