@@ -14,7 +14,7 @@ Der Algorithmus geht folgendermaßen vor:
 1. Kopieren des Spielfeldes und Simulieren des jeweiligen Zuges als nächsten Zug (für alle vier)
 2. Zufällig generierte Züge spielen bis "Game Over" erreicht ist
 3. Den bei der Simulation erreichten Score zurückgeben und diesen Wert speichern<br>
---> Schritt 1-3 erneut durchlaufen (z.B. 500 mal) und die Scores summieren<br>
+--> Schritt 1-3 erneut durchlaufen (z.B. 500 mal) und die Scores summieren (im Fall von 500 Wiederholungen also pro Zug 2000 Simulationen)<br>
 --> Nach den Durchläufen wird der entsprechende Zug mit dem höchsten Score ausgeführt und der Algorithmus wird auf dem neuen Spielfeld erneut aufgerufen
 
 Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Versuche je Reihe, gerundet):
