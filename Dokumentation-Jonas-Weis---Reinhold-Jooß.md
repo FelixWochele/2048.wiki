@@ -19,7 +19,7 @@ Der Algorithmus geht folgendermaßen vor:
 
 Beim von uns implementierten Algorithmus werden folgende Werte erreicht (10 Versuche je Reihe, gerundet):
 
-| Wiederholungen  | Max Tile | AvG Tile | Max Score | AvG Score | AvG Time | Gewonnen |
+| Wiederholungen  | max Tile | avg Tile | max Score | avg Score | avg Time | Gewonnen |
 | ----------------| --------- | ------- | --------- | --------- | -------- | -------- |
 |         10      | 2048      | 1029    | 27336     | 13058     | 83s      | 30%      |
 |        100      | 4096      | 2764    | 60680     | 41175     | 270s     | 90%      |
