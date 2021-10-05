@@ -1,6 +1,6 @@
 # Zuständigkeit
 * Architektur
-  * Factory-Pattern
+  * Factory
   * Schnittstellen
 * Businesslogik
   * Highscore-Verwaltung
@@ -16,7 +16,7 @@ Das Projekt 2048 besteht aus den drei Modulen
 
 	• UI
 
-Es gibt eine unidirektionale Abhängigkeit vom UI-Modul zum Controller-Modul. Die Erzeugungsabhängigkeiten hiervon werden in der Klasse "ComponentFaktory" durch das Factory-Pattern mittels Schnittstellen entkoppelt. 
+Es gibt eine unidirektionale Abhängigkeit vom UI-Modul zum Controller-Modul. Die Erzeugungsabhängigkeiten hiervon werden in der Factory Klasse "ComponentFaktory" mittels Schnittstellen entkoppelt. 
 
 Das Module ControllerTest ist für UnitTests vorgesehen.
 
